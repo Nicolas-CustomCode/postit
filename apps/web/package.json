@@ -14,7 +14,7 @@
   "//scripts": "dev e start passam por scripts/next.cjs, que lê o .env da raiz e traduz WEB_PORT para a porta do Next. O Next não lê a porta do .env: o servidor HTTP sobe antes de qualquer código do projeto (dor registrada no nossobuncker). typecheck roda next typegen antes, para o tsc conferir as rotas da árvore atual e não as da última build.",
   "dependencies": {
     "@repo/shared": "*",
-    "@serwist/turbopack": "9.5.12",
+    "@serwist/turbopack": "9.6.0",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
     "cn": "^0.4.0",
